@@ -97,5 +97,7 @@ The system successfully detects human body landmarks and generates a skeletal re
 ## 👨‍💻 Author
 
 **Harshit Verma**
+
 Master of Computer Applications (MCA)
+
 Vellore Institute of Technology (VIT)
